@@ -1,0 +1,13 @@
+*.class
+*.jar
+*.war
+*.ear
+database.db
+*.log
+.DS_Store
+build/
+target/
+.idea/
+*.iml
+.vscode/
+
